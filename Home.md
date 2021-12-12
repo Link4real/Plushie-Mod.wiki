@@ -1,3 +1,3 @@
 Welcome to the Plushie-Mod wiki!
 
-this wiki does not exist!
+https://link4real.github.io/wiki/plushies.html
